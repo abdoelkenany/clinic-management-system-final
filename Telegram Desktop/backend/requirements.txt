@@ -1,0 +1,7 @@
+Flask
+flask-cors
+pymongo
+PyJWT
+python-dotenv
+Werkzeug
+google-genai
